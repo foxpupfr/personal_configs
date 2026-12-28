@@ -1,6 +1,6 @@
 {
   "layer": "top",
-  "position": "bottom",
+  "position": "top",
   "modules-left": ["hyprland/workspaces"],
 
   "modules-center": ["clock", "custom/weather"],
@@ -43,7 +43,7 @@
   },
 
   "clock": {
-    "timezone": "Asia/kolkata",
+    "timezone": "Asia/Kolkata",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
     "format": "{:%d/%m/%Y - %I:%M:%S %p}",
     "interval": 1
@@ -64,7 +64,7 @@
   },
 
   "memory": {
-    "interval": 30,
+    "interval": 2,
     "format": "  {used:0.1f}G/{total:0.1f}G"
   },
 
