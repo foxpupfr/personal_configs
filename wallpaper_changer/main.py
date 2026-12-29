@@ -38,7 +38,7 @@ else:
             wallpaper = file.read()
             subprocess.run(["awww", "img", "/home/sillyfox/Pictures/wallpapers/papers/" + wallpaper]) # Hardcoded path
     except FileNotFoundError:
-        subprocess.run(["kitty echo 'wallpaper_changer_error: Rerun with user flag for intilisation `python3 /path/to/script/main.py user`\nWhile putting it in your hyprland.lua do `python3 /path/to/script/main.py hypr`'"])
+        subprocess.run(["kitty","--hold","echo", "'wallpaper_changer_error: Rerun with user flag for intilisation `python3 /path/to/script/main.py user`\nWhile putting it in your hyprland.lua do `python3 /path/to/script/main.py hypr`'"])
 
 
 
